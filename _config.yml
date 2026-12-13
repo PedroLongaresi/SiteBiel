@@ -1,3 +1,6 @@
-theme: jekyll-theme-minimal
-title: Octocat's homepage
-description: Bookmark this to keep an eye on my project updates!
+title: Gabriel Longaresi Advocacia
+description: Advocacia em Ribeirão Preto - SP. OAB/SP 534.783.
+lang: pt-BR
+exclude:
+  - README.md
+  - .git
