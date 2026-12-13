@@ -3,8 +3,8 @@
 
     // ===== CONFIGURAÇÃO: substitua pelos contatos reais =====
     var CONFIG = {
-        whatsapp: '5516999999999',          // DDI + DDD + número, só dígitos
-        email: 'contato@exemplo.com.br'
+        whatsapp: '5516992613128',          // DDI + DDD + número, só dígitos
+        email: 'gabrielongaresi@hotmail.com'
     };
 
     document.documentElement.classList.add('js');
